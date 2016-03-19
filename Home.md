@@ -1,1 +1,1 @@
-Welcome to the dj wiki!
+Welcome to the Daraja Framework wiki!
