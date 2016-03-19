@@ -12,6 +12,14 @@ Example:
 
 `<indy-home>\Lib\Core\`
 
+## Optional source
+
+Some useful (but optional) units are located in the `optional` subfolder. Include it when needed:
+
+`<daraja-home>\source;<daraja-home>\source\optional;<indy-home>\Lib\Core\;<indy-home>\Lib\Protocols\;<indy-home>\Lib\System\`
+
+
+
 
 
 
