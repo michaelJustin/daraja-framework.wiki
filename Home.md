@@ -7,3 +7,7 @@ welcome to the Daraja Framework wiki!
 ## project home
 
 <https://darajaframework.com/>
+
+## getting started PDF
+
+<https://darajaframework.com/docs/1.0/DarajaFrameworkGettingStarted.pdf>
