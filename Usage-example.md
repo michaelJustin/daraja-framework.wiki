@@ -37,4 +37,4 @@ Alternatively, a more general resource handler may be used, which should handle 
 
     Context1.Add(TCatchAllResource, '*.html');
 
-This resource handler would then receive requests for /context1/index.html, /context1/otherpage.html, and even resources in subpath such as /context1/sub/page.html. (but not requests for other context, such as /context2/index.html!)  
+This resource handler would then receive requests for `/context1/index.html`, `/context1/otherpage.html`, and also resources in subpaths such as `/context1/sub/page.html`. (but not requests for other context, such as `/context2/index.html`!)  
