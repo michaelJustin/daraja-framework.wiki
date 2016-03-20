@@ -25,10 +25,16 @@ In the Daraja Framework, creating a context only requires the context name as th
 
 # Dynamic resource handlers
 
-Context need resource handlers to process requests. A resource handler is responsible for the generation of the HTTP response matching a specific client request.
+Context need resource handlers to process requests. A **resource handler** is responsible for the generation of the HTTP response matching a specific client request.
 
 However, the routing between the actual HTTP request and the resource handler is performed via 'mapping' rules.
 
 For example, a resource handler which returns a HTML document could be mapped to the `/context1/index.html` resource path with this **absolute path** resource handler mapping:
 
     Context1.Add(TIndexPageResource, '/index.html');
+
+Alternatively, a more general resource handler may be used, which should handle requests to any resources with the extension `*.html`:
+
+    Context1.Add(TCatchAllResource, '*.html');
+
+This resource handler would then receive requests for /context1/index.html, /context1/otherpage.html, and even resources in subpath such as /context1/sub/page.html. (but not requests for other context, such as /context2/index.html!)  
