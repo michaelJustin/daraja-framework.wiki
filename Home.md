@@ -2,8 +2,8 @@ welcome to the Daraja Framework wiki!
 
 ### wiki pages
 
-[[IDE configuration]]
-[[Usage examples]]
+* [[IDE configuration]]
+* [[Usage example]]
 
 ### project home
 
