@@ -35,6 +35,6 @@ For example, a resource handler which returns a HTML document could be mapped to
 
 Alternatively, a more general **suffix mapping** resource handler may be used, which should handle requests to any resources with the extension `*.html`:
 
-    Context1.Add(TCatchAllResource, '*.html');
+    Context1.Add(TCatchAllHtmlResource, '*.html');
 
 This resource handler will be invoked for all requests for *.html resources - independent of their actual document name, and also for resources in sub-paths like `/context1/this/works/with_any_page.html`. (But note: the resource handler will _not_ receive requests for other context, such as `/context2/index.html`!)
