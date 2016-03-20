@@ -29,6 +29,6 @@ Context need resource handlers to process requests. A resource handler is respon
 
 However, the routing between the actual HTTP request and the resource handler is performed via 'mapping' rules.
 
-For example, a resource handler which returns a HTML document could be mapped to the /context1/index.html resource path with this resource handler mapping:
+For example, a resource handler which returns a HTML document could be mapped to the `/context1/index.html` resource path with this **absolute path** resource handler mapping:
 
-    Context1.Add(TIndexPageResource, 'index.html');
+    Context1.Add(TIndexPageResource, '/index.html');
