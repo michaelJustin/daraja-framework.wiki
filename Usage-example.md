@@ -17,12 +17,18 @@ In the Daraja Framework, creating a context only requires the context name as th
       Server := TdjServer.Create;
       try
         Context1 := TdjWebAppContext.Create('context1');
-        Server.AddContext(Context); 
+        Server.AddContext(Context1); 
         Context2 := TdjWebAppContext.Create('context2');
-        Server.AddContext(Context); 
+        Server.AddContext(Context2); 
         Server.Start;
         ... 
 
-# Dynamic resources
+# Dynamic resource handlers
 
-Every context can serve any resource 
+Context need resource handlers to process requests. A resource handler is responsible for the generation of the HTTP response matching a specific client request.
+
+However, the routing between the actual HTTP request and the resource handler is performed via 'mapping' rules.
+
+For example, a resource handler which returns a HTML document could be mapped to the /context1/index.html resource path with this resource handler mapping:
+
+    Context1.Add(TIndexPageResource, 'index.html');
