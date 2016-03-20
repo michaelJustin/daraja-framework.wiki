@@ -37,4 +37,4 @@ Alternatively, a more general **suffix mapping** resource handler may be used, w
 
     Context1.Add(TCatchAllResource, '*.html');
 
-This resource handler would then receive all requests for *.html resources, independent of their 'document name' including resources in sub-paths such as `/context1/this/works/with_any_page.html`. (But _not_ with requests for other context, such as `/context2/index.html`!)  
+This resource handler will be invoked for all requests for *.html resources - independent of their actual document name, and also for resources in sub-paths like `/context1/this/works/with_any_page.html`. (But note: the resource handler will _not_ receive requests for other context, such as `/context2/index.html`!)
