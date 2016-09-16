@@ -11,7 +11,7 @@ welcome to the Daraja Framework wiki!
 
 ### "getting started" PDF
 
-<https://darajaframework.com/docs/1.1/DarajaFrameworkGettingStarted.pdf>
+<https://www.habarisoft.com/daraja_framework/1.1/docs/DarajaFrameworkGettingStarted.pdf>
 
 ### on-line API docs
 
