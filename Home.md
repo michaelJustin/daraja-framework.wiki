@@ -15,4 +15,4 @@ welcome to the Daraja Framework wiki!
 
 ### on-line API docs
 
-<https://darajaframework.com/docs/1.1/>
+<https://www.habarisoft.com/daraja_framework/1.1/docs/api/>
