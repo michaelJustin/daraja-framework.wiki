@@ -1,9 +1,5 @@
 welcome to the Daraja Framework wiki!
 
-### wiki pages
-
-* [[Usage example]]
-
 ### project home
 
 <https://www.habarisoft.com/daraja_framework.html>
