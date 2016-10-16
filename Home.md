@@ -1,5 +1,3 @@
-welcome to the Daraja Framework wiki!
-
 ### project home
 
 <https://www.habarisoft.com/daraja_framework.html>
