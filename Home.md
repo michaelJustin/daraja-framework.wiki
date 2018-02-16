@@ -4,8 +4,8 @@
 
 ### "getting started" PDF
 
-<https://www.habarisoft.com/daraja_framework/1.1/docs/DarajaFrameworkGettingStarted.pdf>
+<https://www.habarisoft.com/daraja_framework/1.2/docs/DarajaFrameworkGettingStarted.pdf>
 
 ### on-line API docs
 
-<https://www.habarisoft.com/daraja_framework/1.1/docs/api/>
+<https://www.habarisoft.com/daraja_framework/1.2/docs/api/>
