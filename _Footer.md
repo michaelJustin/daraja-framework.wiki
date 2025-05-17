@@ -1,1 +1,0 @@
-![](https://www.habarisoft.com/images/daraja_logo_landscape_2016_2.png)
