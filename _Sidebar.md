@@ -1,1 +1,0 @@
-Daraja is a flexible HTTP framework for Object Pascal, based on the stand-alone HTTP server in the free open source library Internet Direct (Indy).
