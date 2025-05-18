@@ -1,5 +1,10 @@
 A context represents a logical unit in a web application.
 
+For example, if the web application running at example.local uses the contexts 'baz' and 'qux', its resources may located at paths such as
+- http://example.local/baz/index.html
+- http://example.local/baz/download/readme.rtf
+- http://example.local/qux/admin/user.html
+
 ## Context creation 
 
 The statement `Context := TdjWebAppContext.Create('baz');` creates a new context with the context path `/baz`.
