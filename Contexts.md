@@ -2,26 +2,61 @@ A context represents a logical unit in a web application.
 
 ## Context creation 
 
-The line
-
-`Context := TdjWebAppContext.Create('baz');`
-
-creates the new context `baz`.
+The statement `Context := TdjWebAppContext.Create('baz');` creates a new context with the context path `/baz`.
 
 ## Context registration
 
-`Server.Add(Context);`
-
-registers the context with the server.
+The statement `Server.Add(Context);` registers the context with the server.
 
 ## Options
 
+### Root context
+
+The statement `Context := TdjWebAppContext.Create('');` creates a new root context, which has an empty context path.
+
 ### Session support
 
-`Context := TdjWebAppContext.Create('qux', True);`
-
-creates the new context `qux` with automatic session creation.
+The statement `Context := TdjWebAppContext.Create('qux', True);` creates the new context `qux` with automatic session creation.
 
 #### Code example
 
-https://github.com/michaelJustin/daraja-framework/blob/c8802f0f595393f7b165be71b2091fe4d1a29ce6/demo/02_sessions/MainUnit.pas#L41-L58
+```Pascal
+procedure TSessionDemoResource.OnGet(Request: TdjRequest; Response: TdjResponse);
+var
+  RequestCountForSession: string;
+begin
+  RequestCountForSession := Request.Session.Content.Values['count'];
+  if RequestCountForSession = '' then RequestCountForSession := '1';
+
+  Request.Session.Content.Values['count'] :=
+    IntToStr(StrToInt(RequestCountForSession) + 1);
+
+  Response.ContentText :=
+    Format('Your Session ID is %s ', [Request.Session.SessionID]) + #10 +
+    Format('I have received %s GET Requests during this session', [RequestCountForSession]);
+
+  Response.ContentType := 'text/plain';
+end;
+```
+
+```Pascal
+procedure Demo;
+var
+  Server: TdjServer;
+  Context: TdjWebAppContext;
+begin
+  Server := TdjServer.Create(80);
+  try
+    Context := TdjWebAppContext.Create('tutorial', True);
+    Context.Add(TSessionDemoResource, '/session');
+    Server.Add(Context);
+    Server.Start;
+    WriteLn('Server is running, please open http://127.0.0.1/tutorial/session');
+    WriteLn('Hit enter to terminate.');
+    ReadLn;
+  finally
+    Server.Free;
+  end;
+end;
+```
+
