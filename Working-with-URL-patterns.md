@@ -2,18 +2,18 @@
 
 ## Exact Mapping:
 
-Examples: /index.html, /report.csv, /admin, /download
+Examples: `/index.html`, `/report.csv`, `/admin`, `/download`
 
 ## Path-Based Mapping with Wildcards:
 
-Using /* after a path, like /products/*, means any request to the /products path and its sub-paths will be mapped to the web component.
+Using `/*` after a path, like `/products/*`, means any request to the /products path and its sub-paths will be mapped to the web component.
 
-Examples: /*, /admin/*
+Examples: `/*`, `/admin/*`
 
 ## Extension-Based Mapping:
 
-Mapping with *.page (or any other extension) allows the  web component to handle requests for all resources ending with that extension.
-For example, *.html can be used to handle HTML pages.
+Mapping with `*.page` (or any other extension) allows the  web component to handle requests for all resources ending with that extension.
+For example, `*.html` can be used to handle HTML pages.
 
 # Code example
 
