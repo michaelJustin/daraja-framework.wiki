@@ -4,6 +4,11 @@ A context represents a logical unit in a web application.
 
 The statement `Context := TdjWebAppContext.Create('baz');` creates a new context with the context path `/baz`.
 
+### Notes
+
+- Multiple contexts may have the same context path and they are called in order until one handles the request.
+  - Example: see unit test `TAPIConfigTests.AddTwoContextWithSameName;`
+
 ## Context registration
 
 The statement `Server.Add(Context);` registers the context with the server.
