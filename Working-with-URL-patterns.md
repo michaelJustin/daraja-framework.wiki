@@ -1,5 +1,3 @@
-# Working with URL patterns
-
 ## Mapping types
 
 ### Exact Mapping:
