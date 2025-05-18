@@ -1,21 +1,21 @@
-## Mapping types
+# Mapping types
 
-### Exact Mapping:
+## Exact Mapping:
 
 Examples: /index.html, /report.csv, /admin, /download
 
-### Path-Based Mapping with Wildcards:
+## Path-Based Mapping with Wildcards:
 
 Using /* after a path, like /products/*, means any request to the /products path and its sub-paths will be mapped to the web component.
 
 Examples: /*, /admin/*
 
-### Extension-Based Mapping:
+## Extension-Based Mapping:
 
 Mapping with *.page (or any other extension) allows the  web component to handle requests for all resources ending with that extension.
 For example, *.html can be used to handle HTML pages.
 
-## Code example
+# Code example
 
 From unit tests:
 
@@ -33,7 +33,6 @@ begin
     Context.Add(TExamplePage, '*.txt');
     Server.Add(Context);
     Server.Start;
-
 
     CheckGETResponseEquals('example', '/example/index.html');
     CheckGETResponseEquals('example', '/example/test.txt');
