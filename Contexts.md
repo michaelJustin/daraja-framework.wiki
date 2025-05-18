@@ -16,28 +16,10 @@ The statement `Context := TdjWebAppContext.Create('');` creates a new root conte
 
 ### Session support
 
-The statement `Context := TdjWebAppContext.Create('qux', True);` creates the new context `qux` with automatic session creation.
+The statement `Context := TdjWebAppContext.Create('qux', True);` creates a new context with the context path `qux` with automatic **session** creation enabled.
 
 #### Code example
 
-```Pascal
-procedure TSessionDemoResource.OnGet(Request: TdjRequest; Response: TdjResponse);
-var
-  RequestCountForSession: string;
-begin
-  RequestCountForSession := Request.Session.Content.Values['count'];
-  if RequestCountForSession = '' then RequestCountForSession := '1';
-
-  Request.Session.Content.Values['count'] :=
-    IntToStr(StrToInt(RequestCountForSession) + 1);
-
-  Response.ContentText :=
-    Format('Your Session ID is %s ', [Request.Session.SessionID]) + #10 +
-    Format('I have received %s GET Requests during this session', [RequestCountForSession]);
-
-  Response.ContentType := 'text/plain';
-end;
-```
 
 ```Pascal
 procedure Demo;
@@ -59,4 +41,26 @@ begin
   end;
 end;
 ```
+
+The TSessionDemoResource OnGet method displays the number of requests which it has received from the same session:
+
+```Pascal
+procedure TSessionDemoResource.OnGet(Request: TdjRequest; Response: TdjResponse);
+var
+  RequestCountForSession: string;
+begin
+  RequestCountForSession := Request.Session.Content.Values['count'];
+  if RequestCountForSession = '' then RequestCountForSession := '1';
+
+  Request.Session.Content.Values['count'] :=
+    IntToStr(StrToInt(RequestCountForSession) + 1);
+
+  Response.ContentText :=
+    Format('Your Session ID is %s ', [Request.Session.SessionID]) + #10 +
+    Format('I have received %s GET Requests during this session', [RequestCountForSession]);
+
+  Response.ContentType := 'text/plain';
+end;
+```
+
 
